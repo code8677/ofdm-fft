@@ -1,0 +1,42 @@
+name: RTL Verification & Python Reference
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system tools (Icarus Verilog) and Python deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate twiddle ROMs and run Python reference self-tests
+        run: |
+          python python/twiddle_generator.py
+          python python/fft_reference.py
+          python python/fixed_point_model.py
+
+      - name: Generate RTL vectors and run all 9 RTL testbench configurations
+        run: |
+          python python/verification.py generate
+          python scripts/run_verification.py
+
+      - name: Run RTL-vs-Python analysis and plot generation
+        run: |
+          python python/verification.py analyze
+          python python/performance_plots.py

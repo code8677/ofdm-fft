@@ -1,0 +1,538 @@
+
+
+
+Info: Logic utilisation before packing:
+Info:     Total LUT4s:     12439/83640    14%
+Info:         logic LUTs:   9443/83640    11%
+Info:         carry LUTs:   2996/83640     3%
+Info:           RAM LUTs:      0/10455     0%
+Info:          RAMW LUTs:      0/20910     0%
+
+Info:      Total DFFs:     11652/83640    13%
+
+Info: Packing IOs..
+Info: Packing constants..
+Info: Packing carries...
+Info: Packing LUTs...
+Info: Packing LUT5-7s...
+Info: Packing FFs...
+Info:     1886 FFs paired with LUTs.
+Info: Generating derived timing constraints...
+Info: Promoting globals...
+Info: Checksum: 0xd8e676b6
+
+Info: Device utilisation:
+Info: 	          TRELLIS_IO:       0/    205     0%
+Info: 	                DCCA:       0/     56     0%
+Info: 	              DP16KD:       0/    208     0%
+Info: 	          MULT18X18D:      64/    156    41%
+Info: 	              ALU54B:       0/     78     0%
+Info: 	             EHXPLLL:       0/      4     0%
+Info: 	             EXTREFB:       0/      2     0%
+Info: 	           PCSCLKDIV:       0/      2     0%
+Info: 	             IOLOGIC:       0/    224     0%
+Info: 	            SIOLOGIC:       0/    141     0%
+Info: 	                 GSR:       0/      1     0%
+Info: 	               JTAGG:       0/      1     0%
+Info: 	                OSCG:       0/      1     0%
+Info: 	               SEDGA:       0/      1     0%
+Info: 	                 DTR:       0/      1     0%
+Info: 	             USRMCLK:       0/      1     0%
+Info: 	             CLKDIVF:       0/      4     0%
+Info: 	           ECLKSYNCB:       0/     10     0%
+Info: 	             DLLDELD:       0/      8     0%
+Info: 	              DDRDLL:       0/      4     0%
+Info: 	             DQSBUFM:       0/     14     0%
+Info: 	     TRELLIS_ECLKBUF:       0/      8     0%
+Info: 	        ECLKBRIDGECS:       0/      2     0%
+Info: 	                DCSC:       0/      2     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	          TRELLIS_FF:   11652/  83640    13%
+Info: 	                 VCC:       1/      1   100%
+Info: 	        TRELLIS_COMB:   12935/  83640    15%
+Info: 	        TRELLIS_RAMW:       0/  10455     0%
+
+Info: Placed 2 cells based on constraints.
+Info: Creating initial analytic placement for 18474 cells, random placement wirelen = 1747337.
+Info:     at initial placer iter 0, wirelen = 3760
+Info:     at initial placer iter 1, wirelen = 3305
+Info:     at initial placer iter 2, wirelen = 3298
+Info:     at initial placer iter 3, wirelen = 3337
+Info: Running main analytical placer, max placement attempts per cell = 75971301.
+Info:     at iteration #1, type ALL: wirelen solved = 3331, spread = 248819, legal = 293846; time = 0.49s
+Info:     at iteration #2, type ALL: wirelen solved = 20377, spread = 109141, legal = 141416; time = 0.41s
+Info:     at iteration #3, type ALL: wirelen solved = 27324, spread = 107519, legal = 141817; time = 0.39s
+Info:     at iteration #4, type ALL: wirelen solved = 30539, spread = 107918, legal = 138587; time = 0.38s
+Info:     at iteration #5, type ALL: wirelen solved = 32892, spread = 105299, legal = 138341; time = 0.40s
+Info:     at iteration #6, type ALL: wirelen solved = 34028, spread = 103951, legal = 135516; time = 0.34s
+Info:     at iteration #7, type ALL: wirelen solved = 35277, spread = 103394, legal = 132257; time = 0.33s
+Info:     at iteration #8, type ALL: wirelen solved = 36656, spread = 99419, legal = 132101; time = 0.38s
+Info:     at iteration #9, type ALL: wirelen solved = 38150, spread = 104414, legal = 136306; time = 0.35s
+Info:     at iteration #10, type ALL: wirelen solved = 39145, spread = 105358, legal = 134859; time = 0.38s
+Info:     at iteration #11, type ALL: wirelen solved = 40445, spread = 102498, legal = 133549; time = 0.39s
+Info:     at iteration #12, type ALL: wirelen solved = 40780, spread = 103942, legal = 134962; time = 0.38s
+Info:     at iteration #13, type ALL: wirelen solved = 42410, spread = 103830, legal = 135571; time = 0.33s
+Info: HeAP Placer Time: 7.36s
+Info:   of which solving equations: 3.62s
+Info:   of which spreading cells: 0.42s
+Info:   of which strict legalisation: 1.98s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 2181, wirelen = 132101
+Info:   at iteration #5: temp = 0.000000, timing cost = 2217, wirelen = 118224
+Info:   at iteration #10: temp = 0.000000, timing cost = 2488, wirelen = 114078
+Info:   at iteration #15: temp = 0.000000, timing cost = 2378, wirelen = 111096
+Info:   at iteration #20: temp = 0.000000, timing cost = 2353, wirelen = 110128
+Info:   at iteration #25: temp = 0.000000, timing cost = 2339, wirelen = 109594
+Info:   at iteration #30: temp = 0.000000, timing cost = 2335, wirelen = 109369
+Info:   at iteration #35: temp = 0.000000, timing cost = 2334, wirelen = 109245
+Info:   at iteration #39: temp = 0.000000, timing cost = 2335, wirelen = 109176 
+Info: SA placement time 39.13s
+
+Info: Estimated post-place max frequency for clock 'clk': 32.88 MHz (FAIL at 50.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 66 endpoint(s)
+Info:          + represents [1,66) endpoint(s)
+Info: [-10414,  -8931) |+
+Info: [ -8931,  -7448) |+
+Info: [ -7448,  -5965) |+
+Info: [ -5965,  -4482) |+
+Info: [ -4482,  -2999) |*+
+Info: [ -2999,  -1516) |+
+Info: [ -1516,    -33) |****+
+Info: [   -33,   1450) |********+
+Info: [  1450,   2933) |*****************+
+Info: [  2933,   4416) |***********+
+Info: [  4416,   5899) |***+
+Info: [  5899,   7382) |*************+
+Info: [  7382,   8865) |********************+
+Info: [  8865,  10348) |**************************+
+Info: [ 10348,  11831) |**********************************************+
+Info: [ 11831,  13314) |**************************************************+
+Info: [ 13314,  14797) |*******************************+
+Info: [ 14797,  16280) |**********************************+
+Info: [ 16280,  17763) |************************************************************ 
+Info: [ 17763,  19246) |*******************+
+Info: Checksum: 0xfea4af1c
+Info: Routing globals...
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 67180 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      674        325 |  674   325 |     67057|       1.03       1.03|
+Info:       2000 |     1325        674 |  651   349 |     66911|       0.52       1.54|
+Info:       3000 |     1757       1242 |  432   568 |     66621|       0.64       2.18|
+Info:       4000 |     2070       1929 |  313   687 |     66156|       0.59       2.77|
+Info:       5000 |     2514       2485 |  444   556 |     65778|       0.59       3.36|
+Info:       6000 |     2725       3274 |  211   789 |     65090|       0.45       3.81|
+Info:       7000 |     2982       4017 |  257   743 |     64510|       0.37       4.18|
+Info:       8000 |     3296       4703 |  314   686 |     63985|       0.38       4.56|
+Info:       9000 |     3451       5548 |  155   845 |     63466|       0.32       4.88|
+Info:      10000 |     3665       6334 |  214   786 |     62912|       0.34       5.22|
+Info:      11000 |     3859       7140 |  194   806 |     62518|       0.40       5.62|
+Info:      12000 |     4116       7883 |  257   743 |     62010|       0.39       6.00|
+Info:      13000 |     4362       8637 |  246   754 |     61761|       0.39       6.40|
+Info:      14000 |     4555       9444 |  193   807 |     61506|       0.33       6.72|
+Info:      15000 |     4783      10216 |  228   772 |     60930|       0.43       7.15|
+Info:      16000 |     4966      11033 |  183   817 |     60282|       0.37       7.52|
+Info:      17000 |     5124      11875 |  158   842 |     59886|       0.34       7.86|
+Info:      18000 |     5351      12648 |  227   773 |     59581|       0.45       8.31|
+Info:      19000 |     5547      13452 |  196   804 |     58963|       0.43       8.74|
+Info:      20000 |     5713      14286 |  166   834 |     58318|       0.32       9.06|
+Info:      21000 |     5896      15103 |  183   817 |     57666|       0.30       9.35|
+Info:      22000 |     6046      15953 |  150   850 |     56970|       0.32       9.67|
+Info:      23000 |     6240      16759 |  194   806 |     56469|       0.29       9.96|
+Info:      24000 |     6433      17566 |  193   807 |     55901|       0.33      10.29|
+Info:      25000 |     6588      18411 |  155   845 |     55109|       0.26      10.55|
+Info:      26000 |     6796      19203 |  208   792 |     54541|       0.36      10.91|
+Info:      27000 |     6975      20024 |  179   821 |     53793|       0.29      11.20|
+Info:      28000 |     7204      20795 |  229   771 |     53285|       0.43      11.63|
+Info:      29000 |     7396      21603 |  192   808 |     52808|       0.47      12.09|
+Info:      30000 |     7587      22412 |  191   809 |     52254|       0.37      12.46|
+Info:      31000 |     7832      23167 |  245   755 |     51651|       0.31      12.77|
+Info:      32000 |     8002      23997 |  170   830 |     51085|       0.33      13.11|
+Info:      33000 |     8200      24799 |  198   802 |     50732|       0.29      13.39|
+Info:      34000 |     8350      25649 |  150   850 |     50070|       0.29      13.68|
+Info:      35000 |     8627      26372 |  277   723 |     49708|       0.48      14.17|
+Info:      36000 |     8793      27206 |  166   834 |     49051|       0.29      14.45|
+Info:      37000 |     9051      27948 |  258   742 |     48561|       0.27      14.73|
+Info:      38000 |     9281      28718 |  230   770 |     48300|       0.25      14.98|
+Info:      39000 |     9506      29493 |  225   775 |     47837|       0.35      15.33|
+Info:      40000 |     9686      30313 |  180   820 |     47498|       0.32      15.65|
+Info:      41000 |     9985      31014 |  299   701 |     47031|       0.39      16.05|
+Info:      42000 |    10192      31807 |  207   793 |     46588|       0.32      16.37|
+Info:      43000 |    10411      32588 |  219   781 |     45952|       0.32      16.69|
+Info:      44000 |    10651      33348 |  240   760 |     45299|       0.30      16.98|
+Info:      45000 |    10966      34033 |  315   685 |     44751|       0.37      17.36|
+Info:      46000 |    11236      34763 |  270   730 |     44266|       0.42      17.78|
+Info:      47000 |    11549      35450 |  313   687 |     44406|       0.36      18.13|
+Info:      48000 |    11768      36231 |  219   781 |     43827|       0.29      18.42|
+Info:      49000 |    12103      36896 |  335   665 |     43357|       0.36      18.78|
+Info:      50000 |    12356      37643 |  253   747 |     42697|       0.30      19.08|
+Info:      51000 |    12621      38378 |  265   735 |     42145|       0.33      19.40|
+Info:      52000 |    12884      39115 |  263   737 |     41841|       0.36      19.76|
+Info:      53000 |    13127      39872 |  243   757 |     41180|       0.29      20.05|
+Info:      54000 |    13407      40592 |  280   720 |     40871|       0.50      20.55|
+Info:      55000 |    13721      41278 |  314   686 |     40430|       0.49      21.04|
+Info:      56000 |    13939      42034 |  218   756 |     39831|       0.33      21.37|
+Info:      57000 |    14226      42744 |  287   710 |     39320|       0.36      21.73|
+Info:      58000 |    14530      43429 |  304   685 |     38909|       0.39      22.12|
+Info:      59000 |    14865      44077 |  335   648 |     38346|       0.25      22.37|
+Info:      60000 |    15144      44789 |  279   712 |     37848|       0.26      22.63|
+Info:      61000 |    15508      45416 |  364   627 |     37567|       0.46      23.09|
+Info:      62000 |    15901      46012 |  393   596 |     37246|       0.31      23.40|
+Info:      63000 |    16150      46758 |  249   746 |     36931|       0.42      23.82|
+Info:      64000 |    16596      47308 |  446   550 |     36779|       0.36      24.17|
+Info:      65000 |    17062      47841 |  466   533 |     36390|       0.27      24.44|
+Info:      66000 |    17392      48484 |  330   643 |     35874|       0.28      24.72|
+Info:      67000 |    17799      49076 |  407   592 |     35521|       0.35      25.08|
+Info:      68000 |    18177      49698 |  378   622 |     35289|       0.31      25.39|
+Info:      69000 |    18546      50313 |  369   615 |     34848|       0.38      25.77|
+Info:      70000 |    18914      50942 |  368   629 |     34537|       0.49      26.26|
+Info:      71000 |    19283      51517 |  369   575 |     34084|       0.27      26.52|
+Info:      72000 |    19533      52250 |  250   733 |     33445|       0.35      26.87|
+Info:      73000 |    19789      52934 |  256   684 |     32964|       0.36      27.23|
+Info:      74000 |    20133      53560 |  344   626 |     32575|       0.37      27.60|
+Info:      75000 |    20428      54248 |  295   688 |     32034|       0.35      27.94|
+Info:      76000 |    20702      54874 |  274   626 |     31515|       0.32      28.26|
+Info:      77000 |    20945      55577 |  243   703 |     31058|       0.43      28.69|
+Info:      78000 |    21219      56200 |  274   623 |     30634|       0.24      28.93|
+Info:      79000 |    21513      56837 |  294   637 |     30189|       0.33      29.25|
+Info:      80000 |    21866      57439 |  353   602 |     29713|       0.36      29.61|
+Info:      81000 |    22183      58112 |  317   673 |     29337|       0.48      30.10|
+Info:      82000 |    22564      58709 |  381   597 |     28961|       0.39      30.49|
+Info:      83000 |    22881      59333 |  317   624 |     28505|       0.43      30.92|
+Info:      84000 |    23171      60007 |  290   674 |     27887|       0.31      31.23|
+Info:      85000 |    23496      60603 |  325   596 |     27422|       0.35      31.58|
+Info:      86000 |    23829      61260 |  333   657 |     27286|       0.52      32.10|
+Info:      87000 |    24166      61918 |  337   658 |     27056|       0.55      32.65|
+Info:      88000 |    24437      62634 |  271   716 |     26492|       0.38      33.03|
+Info:      89000 |    24817      63223 |  380   589 |     26148|       0.47      33.50|
+Info:      90000 |    25130      63905 |  313   682 |     27310|       0.40      33.89|
+Info:      91000 |    25234      64801 |  104   896 |     26464|       0.30      34.19|
+Info:      92000 |    25356      65676 |  122   875 |     25858|       0.31      34.50|
+Info:      93000 |    25661      66343 |  305   667 |     25525|       0.51      35.01|
+Info:      94000 |    25885      67111 |  224   768 |     25178|       0.45      35.46|
+Info:      95000 |    26233      67743 |  348   632 |     24793|       0.39      35.86|
+Info:      96000 |    26560      68397 |  327   654 |     24382|       0.40      36.26|
+Info:      97000 |    26849      69103 |  289   706 |     23862|       0.54      36.79|
+Info:      98000 |    27167      69783 |  318   680 |     23589|       0.60      37.40|
+Info:      99000 |    27398      70551 |  231   768 |     23069|       0.46      37.85|
+Info:     100000 |    27641      71273 |  243   722 |     22521|       0.31      38.16|
+Info:     101000 |    27950      71937 |  309   664 |     22158|       0.48      38.64|
+Info:     102000 |    28154      72717 |  204   780 |     21632|       0.35      38.99|
+Info:     103000 |    28434      73411 |  280   694 |     21242|       0.38      39.37|
+Info:     104000 |    28732      74107 |  298   696 |     20889|       0.63      40.00|
+Info:     105000 |    29049      74761 |  317   654 |     20479|       0.43      40.43|
+Info:     106000 |    29365      75413 |  316   652 |     20149|       0.48      40.91|
+Info:     107000 |    29604      76170 |  239   757 |     19535|       0.40      41.31|
+Info:     108000 |    29893      76857 |  289   687 |     19027|       0.41      41.72|
+Info:     109000 |    30145      77571 |  252   714 |     18444|       0.40      42.11|
+Info:     110000 |    30509      78207 |  364   636 |     18404|       0.76      42.87|
+Info:     111000 |    30787      78914 |  278   707 |     18228|       0.66      43.54|
+Info:     112000 |    31080      79592 |  293   678 |     17900|       0.46      43.99|
+Info:     113000 |    31320      80335 |  240   743 |     17398|       0.44      44.43|
+Info:     114000 |    31621      80987 |  301   652 |     17109|       0.47      44.90|
+Info:     115000 |    31884      81673 |  263   686 |     16527|       0.36      45.26|
+Info:     116000 |    32217      82318 |  333   645 |     16151|       0.59      45.85|
+Info:     117000 |    32484      82978 |  267   660 |     15616|       0.39      46.24|
+Info:     118000 |    32767      83659 |  283   681 |     15410|       0.54      46.78|
+Info:     119000 |    33073      84353 |  306   694 |     15186|       0.66      47.45|
+Info:     120000 |    33310      85031 |  237   678 |     14533|       0.28      47.72|
+Info:     121000 |    33615      85691 |  305   660 |     14032|       0.45      48.17|
+Info:     122000 |    33899      86389 |  284   698 |     13811|       0.60      48.77|
+Info:     123000 |    34233      87023 |  334   634 |     13628|       0.68      49.44|
+Info:     124000 |    34534      87694 |  301   671 |     13289|       0.50      49.94|
+Info:     125000 |    34843      88368 |  309   674 |     12939|       0.54      50.48|
+Info:     126000 |    35156      89038 |  313   670 |     12485|       0.44      50.92|
+Info:     127000 |    35433      89743 |  277   705 |     12031|       0.39      51.30|
+Info:     128000 |    35762      90394 |  329   651 |     11571|       0.50      51.80|
+Info:     129000 |    36145      90982 |  383   588 |     11602|       0.65      52.45|
+Info:     130000 |    36347      91780 |  202   798 |     11553|       0.49      52.94|
+Info:     131000 |    36645      92482 |  298   702 |     11395|       0.56      53.50|
+Info:     132000 |    37026      93095 |  381   613 |     11305|       0.74      54.24|
+Info:     133000 |    37356      93764 |  330   669 |     11235|       0.66      54.91|
+Info:     134000 |    37729      94389 |  373   625 |     11171|       0.87      55.77|
+Info:     135000 |    38059      95047 |  330   658 |     10784|       0.59      56.36|
+Info:     136000 |    38380      95701 |  321   654 |     10457|       0.61      56.98|
+Info:     137000 |    38679      96379 |  299   678 |     10071|       0.57      57.54|
+Info:     138000 |    39016      97001 |  337   622 |      9618|       0.74      58.28|
+Info:     139000 |    39193      97824 |  177   823 |     10257|       0.85      59.13|
+Info:     140000 |    39506      98511 |  313   687 |      9788|       1.23      60.36|
+Info:     141000 |    39785      99232 |  279   721 |      9699|       0.82      61.18|
+Info:     142000 |    40156      99850 |  371   618 |      9339|       1.06      62.24|
+Info:     143000 |    40482     100487 |  326   637 |      8819|       0.56      62.80|
+Info:     144000 |    40814     101133 |  332   646 |      8412|       0.71      63.50|
+Info:     145000 |    41073     101874 |  259   741 |      9263|       1.11      64.62|
+Info:     146000 |    41358     102589 |  285   715 |      8821|       1.20      65.81|
+Info:     147000 |    41640     103307 |  282   718 |      8843|       1.02      66.84|
+Info:     148000 |    41941     104006 |  301   699 |      8571|       0.71      67.54|
+Info:     149000 |    42292     104631 |  351   625 |      8218|       0.72      68.26|
+Info:     150000 |    42654     105261 |  362   630 |      7689|       0.44      68.70|
+Info:     151000 |    42996     105894 |  342   633 |      7522|       0.62      69.32|
+Info:     152000 |    43256     106632 |  260   738 |      7969|       0.53      69.86|
+Info:     153000 |    43537     107351 |  281   719 |      7501|       0.79      70.64|
+Info:     154000 |    43958     107928 |  421   577 |      7322|       0.85      71.50|
+Info:     155000 |    44335     108545 |  377   617 |      7143|       0.56      72.05|
+Info:     156000 |    44692     109184 |  357   639 |      6855|       0.60      72.66|
+Info:     157000 |    45080     109794 |  388   610 |      6637|       0.61      73.27|
+Info:     158000 |    45408     110425 |  328   631 |      6271|       0.55      73.82|
+Info:     159000 |    45764     111068 |  356   643 |      6154|       0.78      74.60|
+Info:     160000 |    46148     111683 |  384   615 |      6061|       0.60      75.20|
+Info:     161000 |    46590     112241 |  442   558 |      5873|       0.84      76.04|
+Info:     162000 |    46919     112905 |  329   664 |      5396|       0.41      76.45|
+Info:     163000 |    47330     113494 |  411   589 |      6609|       0.91      77.36|
+Info:     164000 |    47529     114295 |  199   801 |      6227|       0.56      77.92|
+Info:     165000 |    47798     115026 |  269   731 |      5640|       0.63      78.55|
+Info:     166000 |    48194     115630 |  396   604 |      5342|       0.95      79.50|
+Info:     167000 |    48573     116228 |  379   598 |      5047|       0.61      80.10|
+Info:     168000 |    48996     116801 |  423   573 |      4759|       0.57      80.68|
+Info:     169000 |    49359     117436 |  363   635 |      4232|       0.46      81.14|
+Info:     170000 |    49800     117995 |  441   559 |      3988|       0.74      81.88|
+Info:     171000 |    50170     118623 |  370   628 |      3526|       0.47      82.34|
+Info:     172000 |    50571     119216 |  401   593 |      3275|       0.52      82.86|
+Info:     173000 |    51010     119777 |  439   561 |      3257|       1.09      83.95|
+Info:     174000 |    51498     120289 |  488   512 |      3155|       1.04      84.99|
+Info:     175000 |    51913     120874 |  415   585 |      2969|       0.73      85.73|
+Info:     176000 |    52339     121434 |  426   560 |      2610|       0.66      86.39|
+Info:     177000 |    52687     122086 |  348   652 |      2410|       0.58      86.97|
+Info:     178000 |    52910     122794 |  223   708 |      1786|       0.38      87.35|
+Info:     179000 |    52917     123589 |    7   795 |       795|       0.16      87.51|
+Info:     179802 |    52923     124215 |    6   626 |         0|       0.16      87.67|
+Info: Routing complete.
+Info: Router1 time 87.67s
+Info: Checksum: 0x2b641b0d
+
+Info: Critical path report for clock 'clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.52  0.52 Source gen_stage[0].u_stage.u_delay.gen_fifo.rd_ptr_TRELLIS_FF_Q_DI_CCU2C_S1_CIN_CCU2C_COUT_S1_LUT4_C_Z_TRELLIS_FF_DI.Q
+Info:    routing  2.08  2.60 Net in_valid_LUT4_D_Z_CCU2C_S1_1_B0_CCU2C_S1_A0_PFUMX_Z_C0_LUT4_Z_1_D_LUT4_Z_1_D[1] (33,7) -> (14,4)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D_LUT4_Z_D_LUT4_Z_1.A
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  2.84 Source gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D_LUT4_Z_D_LUT4_Z_1.F
+Info:    routing  0.59  3.43 Net gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D_LUT4_Z_D[3] (14,4) -> (14,4)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D_LUT4_Z.D
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  3.67 Source gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D_LUT4_Z.F
+Info:    routing  0.82  4.49 Net gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z_D[2] (14,4) -> (15,4)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z.C
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  4.72 Source gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D_LUT4_Z.F
+Info:    routing  0.61  5.34 Net gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z_D[3] (15,4) -> (15,4)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z.D
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/cells_map_trellis.v:108.23-108.24
+Info:      logic  0.24  5.57 Source gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0_LUT4_Z.F
+Info:    routing  5.72  11.30 Net gen_stage[0].u_stage.gen_rom_mult.byp_im[0]_TRELLIS_FF_Q_3_DI_CCU2C_S0_B0_CCU2C_S1_B0 (15,4) -> (78,34)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0_B0_CCU2C_S0_A1_MULT18X18D_P23.A2
+Info:      logic  3.93  15.22 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0_B0_CCU2C_S0_A1_MULT18X18D_P23.P1
+Info:    routing  5.30  20.52 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0_B0_CCU2C_S0_A1_MULT18X18D_P23_P1 (78,34) -> (27,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_19_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.A
+Info:      logic  0.45  20.97 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_19_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  20.97 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_19_DI_CCU2C_S0_B1_CCU2C_S1_COUT (27,9) -> (27,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.04 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.04 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (27,9) -> (27,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.04 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.04 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_21_DI_CCU2C_S0_B1_CCU2C_S1_COUT (27,9) -> (27,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.11 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.11 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (27,9) -> (27,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.11 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.11 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_23_DI_CCU2C_S0_B1_CCU2C_S1_COUT (27,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.18 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.18 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.18 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.18 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_25_DI_CCU2C_S0_B1_CCU2C_S1_COUT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.25 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.25 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.25 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.25 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_27_DI_CCU2C_S0_B1_CCU2C_S1_COUT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.32 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.32 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.32 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.32 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_29_DI_CCU2C_S0_B1_CCU2C_S1_COUT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.40 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.40 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (28,9) -> (28,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.40 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.40 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_31_DI_CCU2C_S0_B1_CCU2C_S1_COUT (28,9) -> (29,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.47 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.47 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (29,9) -> (29,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.47 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.47 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_33_DI_CCU2C_S0_B1_CCU2C_S1_COUT (29,9) -> (29,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  21.54 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCO
+Info:    routing  0.00  21.54 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_FCI_INT (29,9) -> (29,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCI
+Info:      logic  0.00  21.54 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB1.FCO
+Info:    routing  0.00  21.54 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_35_DI_CCU2C_S0_B1_CCU2C_S1_COUT (29,9) -> (29,9)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:150.7-154.6
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:232.32-232.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.44  21.98 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0_B1_CCU2C_S1$CCU2_COMB0.F
+Info:    routing  1.17  23.15 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0_B1_CCU2C_S1_S0 (29,9) -> (29,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0$CCU2_COMB0.B
+Info:      logic  0.45  23.59 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.59 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0$CCU2_FCI_INT (29,8) -> (29,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  23.59 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  23.59 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_37_DI_CCU2C_S0_COUT (29,8) -> (29,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:175.32-175.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  23.66 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.66 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0$CCU2_FCI_INT (29,8) -> (29,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  23.66 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  23.66 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_39_DI_CCU2C_S0_COUT (29,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:175.32-175.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  23.74 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.74 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0$CCU2_FCI_INT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  23.74 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  23.74 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_41_DI_CCU2C_S0_COUT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:175.32-175.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  23.81 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.81 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0$CCU2_FCI_INT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  23.81 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  23.81 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_43_DI_CCU2C_S0_COUT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:175.32-175.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  23.88 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.88 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0$CCU2_FCI_INT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.00  23.88 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0$CCU2_COMB1.FCO
+Info:    routing  0.00  23.88 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_45_DI_CCU2C_S0_COUT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.FCI
+Info:                          Defined in:
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice/arith_map_ccu2c.v:74.7-80.4
+Info:                               C:\oss-cad-suite\bin\../share/yosys/lattice\ccu2c_sim.vh:9.9-9.13
+Info:                               C:\oss-cad-suite\bin\../share/yosys/mul2dsp.v:175.32-175.125
+Info:                               rtl/complex_multiplier.v:108.33-108.44
+Info:      logic  0.07  23.95 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB0.FCO
+Info:    routing  0.00  23.95 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_FCI_INT (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB1.FCI
+Info:      logic  0.40  24.35 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0$CCU2_COMB1.F
+Info:    routing  0.13  24.48 Net gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_DI_CCU2C_S0_S1 (30,8) -> (30,8)
+Info:                          Sink gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_47.DI
+Info:      setup  0.00  24.48 Source gen_stage[0].u_stage.gen_rom_mult.u_cmult.gen_4mult.p2_r_TRELLIS_FF_Q_47.DI
+Info: 8.06 ns logic, 16.42 ns routing
+
+ERROR: Max frequency for clock 'clk': 40.85 MHz (FAIL at 50.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: times are in ps
+Info:          * represents 68 endpoint(s)
+Info:          + represents [1,68) endpoint(s)
+Info: [ -4481,  -3304) |+
+Info: [ -3304,  -2127) |+
+Info: [ -2127,   -950) |+
+Info: [  -950,    227) |*+
+Info: [   227,   1404) |**+
+Info: [  1404,   2581) |*+
+Info: [  2581,   3758) |***+
+Info: [  3758,   4935) |***************+
+Info: [  4935,   6112) |*****************+
+Info: [  6112,   7289) |******+
+Info: [  7289,   8466) |******+
+Info: [  8466,   9643) |***********+
+Info: [  9643,  10820) |*********************+
+Info: [ 10820,  11997) |***********************+
+Info: [ 11997,  13174) |****************************************+
+Info: [ 13174,  14351) |*********************************************+
+Info: [ 14351,  15528) |*****************************+
+Info: [ 15528,  16705) |**********************+
+Info: [ 16705,  17882) |************************************************************ 
+Info: [ 17882,  19059) |*************************+
+0 warnings, 1 error
+
+Info: Program finished normally.

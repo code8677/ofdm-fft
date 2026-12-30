@@ -1,0 +1,209 @@
+{
+  "tool_notes": {
+    "xilinx": "Yosys 0.72 synth_xilinx -family xc7 post-synthesis mapping (Vivado not installed).",
+    "ecp5": "Yosys 0.72 synth_ecp5 + nextpnr-ecp5 (LFE5U-85F, CABGA381, --out-of-context) post-P&R timing."
+  },
+  "xilinx_xc7_yosys": {
+    "fft64_16b_4mult_nat": {
+      "label": "16-bit Q1.15, 4-mult, natural order",
+      "luts": 5354,
+      "ffs": 7208,
+      "dsp48e1": 16,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 357,
+      "muxf": 0,
+      "raw_cells": {
+        "CARRY4": 357,
+        "LUT2": 678,
+        "LUT4": 749,
+        "LUT6": 1098,
+        "LUT5": 1783,
+        "FDRE": 7208,
+        "INV": 51,
+        "LUT3": 995,
+        "DSP48E1": 16,
+        "BUFG": 1,
+        "IBUF": 36,
+        "OBUF": 37
+      }
+    },
+    "fft64_16b_gauss_nat": {
+      "label": "16-bit Q1.15, 3-mult Gauss, natural order",
+      "luts": 5358,
+      "ffs": 7212,
+      "dsp48e1": 12,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 357,
+      "muxf": 0,
+      "raw_cells": {
+        "CARRY4": 357,
+        "FDRE": 7212,
+        "INV": 51,
+        "LUT2": 682,
+        "LUT3": 995,
+        "LUT4": 741,
+        "LUT6": 1218,
+        "LUT5": 1671,
+        "BUFG": 1,
+        "IBUF": 36,
+        "OBUF": 37,
+        "DSP48E1": 12
+      }
+    },
+    "fft64_16b_4mult_bitrev": {
+      "label": "16-bit Q1.15, 4-mult, bit-reversed out",
+      "luts": 2931,
+      "ffs": 3059,
+      "dsp48e1": 16,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 355,
+      "muxf": 0,
+      "raw_cells": {
+        "CARRY4": 355,
+        "LUT2": 644,
+        "LUT4": 375,
+        "LUT6": 506,
+        "LUT5": 494,
+        "FDRE": 3059,
+        "INV": 50,
+        "LUT3": 862,
+        "DSP48E1": 16,
+        "BUFG": 1,
+        "IBUF": 36,
+        "OBUF": 37
+      }
+    },
+    "fft64_16b_4mult_unscaled": {
+      "label": "16-bit Q1.15, 4-mult, unscaled (000000)",
+      "luts": 5330,
+      "ffs": 7208,
+      "dsp48e1": 16,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 237,
+      "muxf": 0,
+      "raw_cells": {
+        "LUT5": 1783,
+        "CARRY4": 237,
+        "LUT2": 654,
+        "LUT4": 749,
+        "LUT6": 1098,
+        "FDRE": 7208,
+        "LUT3": 995,
+        "INV": 51,
+        "DSP48E1": 16,
+        "BUFG": 1,
+        "IBUF": 36,
+        "OBUF": 37
+      }
+    },
+    "fft64_24b_4mult_nat": {
+      "label": "24-bit Q1.23, 4-mult, natural order",
+      "luts": 7845,
+      "ffs": 11100,
+      "dsp48e1": 32,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 539,
+      "muxf": 0,
+      "raw_cells": {
+        "CARRY4": 539,
+        "FDRE": 11100,
+        "INV": 59,
+        "LUT2": 1133,
+        "LUT3": 1406,
+        "LUT4": 1012,
+        "LUT5": 2620,
+        "LUT6": 1615,
+        "DSP48E1": 32,
+        "BUFG": 1,
+        "IBUF": 52,
+        "OBUF": 53
+      }
+    },
+    "fft_ifft_top_16b_4mult_nat": {
+      "label": "Top FFT/IFFT 16-bit Q1.15, 4-mult, natural",
+      "luts": 5492,
+      "ffs": 7229,
+      "dsp48e1": 16,
+      "bram": 0,
+      "lutram": 0,
+      "carry4": 372,
+      "muxf": 0,
+      "raw_cells": {
+        "CARRY4": 372,
+        "LUT2": 689,
+        "LUT4": 755,
+        "LUT6": 1111,
+        "LUT5": 1821,
+        "FDRE": 7229,
+        "INV": 88,
+        "LUT3": 1028,
+        "DSP48E1": 16,
+        "BUFG": 1,
+        "IBUF": 37,
+        "OBUF": 37
+      }
+    }
+  },
+  "ecp5_nextpnr": {
+    "fft64_16b_4mult_nat": {
+      "label": "16-bit Q1.15, 4-mult, natural order",
+      "fmax_mhz": 71.53,
+      "critical_path_ns": 13.98,
+      "trellis_comb": 8214,
+      "trellis_ff": 7880,
+      "mult18x18d": 16,
+      "dp16kd": 0,
+      "throughput_msps": 71.53,
+      "throughput_mframes_s": 1.1177,
+      "timing_50mhz": "PASS"
+    },
+    "fft64_16b_gauss_nat": {
+      "label": "16-bit Q1.15, 3-mult Gauss, natural order",
+      "fmax_mhz": 66.12,
+      "critical_path_ns": 15.124,
+      "trellis_comb": 8426,
+      "trellis_ff": 7772,
+      "mult18x18d": 12,
+      "dp16kd": 0,
+      "throughput_msps": 66.12,
+      "throughput_mframes_s": 1.0331,
+      "timing_50mhz": "PASS"
+    },
+    "fft64_16b_4mult_bitrev": {
+      "label": "16-bit Q1.15, 4-mult, bit-reversed out",
+      "fmax_mhz": 70.86,
+      "critical_path_ns": 14.112,
+      "trellis_comb": 4534,
+      "trellis_ff": 3731,
+      "mult18x18d": 16,
+      "dp16kd": 0,
+      "throughput_msps": 70.86,
+      "throughput_mframes_s": 1.1072,
+      "timing_50mhz": "PASS"
+    },
+    "fft64_24b_4mult_nat": {
+      "label": "24-bit Q1.23, 4-mult, natural order",
+      "fmax_mhz": 40.85,
+      "critical_path_ns": 24.48,
+      "trellis_comb": 12935,
+      "trellis_ff": 11652,
+      "mult18x18d": 64,
+      "dp16kd": 0,
+      "throughput_msps": 40.85,
+      "throughput_mframes_s": 0.6383,
+      "timing_50mhz": "FAIL"
+    }
+  },
+  "simulation_measured": {
+    "tool": "Icarus Verilog 14.0",
+    "latency_cycles_bit_reversed": 78,
+    "latency_cycles_natural_order": 143,
+    "continuous_frame_period_cycles": 64,
+    "samples_per_clock_streaming": 1.0
+  }
+}
